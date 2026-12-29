@@ -1,0 +1,13 @@
+{
+  "name": "downloads-cleaner-cli",
+  "version": "1.0.0",
+  "description": "CLI utility to sort and clean Downloads folder",
+  "author": "cr1stal",
+  "type": "module",
+  "main": "./src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20.0.0" }
+}
