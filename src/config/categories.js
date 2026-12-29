@@ -4,7 +4,14 @@ export const CATEGORIES = {
   Archives: ['.zip', '.rar', '.7z', '.tar', '.gz'],
   Installers: ['.exe', '.msi', '.iso', '.dmg'],
   Media: ['.mp4', '.mkv', '.avi', '.mov', '.mp3', '.wav', '.flac', '.ogg'],
-  Code: ['.js', '.mjs', '.ts', '.json', '.html', '.css', '.py', '.ps1', '.sh', '.sql']
+  Code: [
+  '.js', '.mjs', '.cjs', '.ts', '.mts', '.cts', '.jsx', '.tsx',
+  '.html', '.htm', '.css', '.scss', '.sass', '.less', '.vue', '.svelte',
+  '.py', '.pyw', '.java', '.kt', '.kts', '.c', '.cpp', '.h', '.hpp',
+  '.cs', '.go', '.rs', '.php', '.rb', '.swift', '.dart', '.lua',
+  '.ps1', '.sh', '.bash', '.zsh', '.bat', '.cmd',
+  '.json', '.jsonc', '.yaml', '.yml', '.toml', '.xml', '.ini', '.env', '.sql',
+],
 };
 
 export const DEFAULT_CATEGORY = 'Other';
