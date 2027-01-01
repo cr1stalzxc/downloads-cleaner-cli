@@ -3,7 +3,7 @@ import { join } from "node:path";
 import { isIgnoredFile, getCategoryByFileName, getUniqueFilePath } from "../utils/fileHelper.js";
 
 export async function sortFiles(targetDir, { dryRun = false } = {}){
-  const entries = await readdir(targetDir, { withFileTypes: true})
+  const entries = await readdir(targetDir, { withFileTypes: true })
   
   const movedFiles = []
 
@@ -24,7 +24,6 @@ export async function sortFiles(targetDir, { dryRun = false } = {}){
     }
     catch (error){
       console.error(`Не удалось переместить ${entry.name}: ${error.message}`);
-      continue;
     }
   }
   return movedFiles;

@@ -4,8 +4,7 @@ import { access } from "node:fs/promises";
 
 export function isIgnoredFile(fileName) {
   const fileExtension = extname(fileName).toLowerCase()
-  if (IGNORED_FILES.has(fileName) || IGNORED_EXTENSIONS.has(fileExtension)) return true;
-  else return false;
+  return IGNORED_FILES.has(fileName) || IGNORED_EXTENSIONS.has(fileExtension);
 }
 
 export function getCategoryByFileName(fileName){
@@ -34,7 +33,7 @@ export async function getUniqueFilePath(targetDir, fileName){
     let counter = 1;
     while (true){
       let candidatePath = join(targetDir, `${nameWithoutExt} (${counter})${ext}`)
-      if (!(await fileExists(candidatePath)) == true){
+      if (!(await fileExists(candidatePath))){
         return candidatePath
       }
       counter++
